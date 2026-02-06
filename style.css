@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+/* 
+.header{
+    background:  transparent;
+    color: #fff;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+.hero-banner {
+    background: url('https://via.placeholder.com/1200x400') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+h1{
+    font-size: 48px;
+
+}
+.whitesection{
+    height: 100vh;
+}
+.text-section{
+    padding: 80px 0px;
+    background-color: #d3c9c9;
+    color: #fff;
+    overflow: hidden;
+}
+.text-section h3{
+    font-size: 300px;
+    text-transform: uppercase;
+    text-wrap: nowrap;
+    color: rgb(67, 236, 24);
+    text-shadow: #333 2px 2px 4px;
+    font-weight: bold;
+}
+
+
+.mouse{
+    width: 100%;
+    height: 100vh;
+    background: #000;
+}
+
+.cursor{
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fff;
+    background: #fff;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+} */
+
+
+
+
+/* gsp menu */
+
+.main-section{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    padding: 20px 0;
+}
+
+h1{
+    color: #fff;
+    font-size: 36px;
+    font-weight: bold;}
+.menu{
+    position: absolute;
+    top: 0;
+    right: -30%;
+    width: 30%;
+    height: 100vh;
+    background-color: #ca9f9f4d;
+    padding: 50px 40px;
+    backdrop-filter: blur(20px);
+}
+.menu ul{
+    list-style: none;
+}
+.menu ul li{
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    cursor: pointer;
+    list-style: none;
+}
+.menu ul li:hover{
+    color: #000;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+.bar i{
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+}
+.cross i{
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    font-size: 22px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    cursor: pointer;
+}
