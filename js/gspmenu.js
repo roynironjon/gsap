@@ -2,6 +2,7 @@
 
 var bar = document.querySelector('.bar')
 var cross = document.querySelector('.cross')
+var overly = document.querySelector('.overly')
 
 var tl = gsap.timeline()
 
@@ -9,7 +10,10 @@ tl.to('.menu',{
     right: 0,
     duration: 1,
 })
-
+tl.to('.overly',{
+    opacity: 1,
+    duration: 1,
+})
 tl.from('.menu ul li',{
     opacity: 0,
     x: 90,
