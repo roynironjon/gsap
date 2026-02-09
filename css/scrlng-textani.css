@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 1400px;
+    background-color: #000;
+}
+
+.container{
+    background: #b7e110;
+    padding: 20px 0;
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+}
+
+.marque{
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-right: 40px;
+    transform: translateX(-100%);
+}
+.marque h2{
+    font-size: 2rem;
+    color: #000;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.marque i{
+    font-size: 2rem;
+    color: #000;
+}
+
+.page-1,
+.page-2{
+    height: 100vh;
+}
